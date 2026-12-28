@@ -1,28 +1,28 @@
 class Jquants < Formula
   desc "CLI tool for querying the J-Quants API V2 (Japanese stock market data)"
   homepage "https://github.com/J-Quants/jquants-cli"
-  version "1.6.0"
+  version "1.7.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/J-Quants/jquants-cli/releases/download/v#{version}/jquants-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "03a1150fa2a481726509fa9b0bff441e5143728afa37b6bf7f3076b6665c5ce5"
+      sha256 "f6bcb21e60e0c4a1eabef6072af375bcea3d3875064c2e0ed3f42904498e3ec2"
     end
     on_arm do
       url "https://github.com/J-Quants/jquants-cli/releases/download/v#{version}/jquants-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "cb229346b38545bce84b6dd84f4afed6b8a46780321f96d2b1f651ed6000316f"
+      sha256 "e4fe66909470ccbeaf03c5d05b17c5d3b44e0a045287b3e3303d23920e32d7bc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/J-Quants/jquants-cli/releases/download/v#{version}/jquants-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "478f0a8641ec1960e8891269aad7954a375fb34e87a9e15327cbe029150f1610"
+      sha256 "390f6467c0629943fb29d5879121e54443525048d6670c1b6474b0a5deb0667b"
     end
     on_arm do
       url "https://github.com/J-Quants/jquants-cli/releases/download/v#{version}/jquants-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7e12ddfdf99f7c7db91959a29e5ecd9cfd0d706a11db2ac3949eca2a5e03fbc0"
+      sha256 "ba896c3adc7ce0e40587249fd7077af31778ac82f9b7589b36a5304382929611"
     end
   end
 
